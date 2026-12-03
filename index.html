@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Shopping Website</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e3e6e6;
+        }
+
+        header {
+            background-color: #131921;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #ff9900;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            background-color: #232f3e;
+            padding: 15px;
+            text-align: center;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+        }
+
+        nav a:hover {
+            background-color: #ff9900;
+            color: black;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        .banner {
+            position: relative;
+            background-color: #ffd814;
+            text-align: center;
+            padding: 50px;
+            margin-bottom: 20px;
+        }
+
+        .offer {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: red;
+            color: white;
+            padding: 10px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        section h2 {
+            margin-bottom: 20px;
+        }
+
+        .products {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #f5f5f5;
+            width: 220px;
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        .card img {
+            width: 150px;
+            height: 130px;
+            object-fit: contain;
+        }
+
+        .card h3 {
+            margin: 10px;
+        }
+
+        .card p {
+            color: green;
+            font-weight: bold;
+        }
+
+        .card button {
+            background-color: #ffd814;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 10px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background-color: orange;
+        }
+
+        .static-box {
+            position: static;
+            background-color: lightblue;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        .fixed {
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            background-color: #ff9900;
+            color: black;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #131921;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .products {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>amazon</h1>
+
+        <span>Online Shopping Store</span>
+
+        <input type="text" placeholder="Search Products">
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#electronics">Electronics</a>
+        <a href="#fashion">Fashion</a>
+        <a href="#offers">Offers</a>
+    </nav>
+
+    <main id="home">
+
+        <div class="banner">
+            <h2>Welcome to Amazon Shopping</h2>
+            <p>Discover amazing products at best prices!</p>
+
+            <div class="offer">
+                50% OFF
+            </div>
+        </div>
+
+        <section id="electronics">
+            <h2>Electronics Products</h2>
+
+            <div class="products">
+
+                <div class="card">
+                    <img src="https://placehold.co/150x130?text=Mobile"
+                         alt="Mobile">
+                    <h3>Smartphone</h3>
+                    <p>Price: ₹15,000</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://placehold.co/150x130?text=Laptop"
+                         alt="Laptop">
+                    <h3>Laptop</h3>
+                    <p>Price: ₹45,000</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://placehold.co/150x130?text=Headphones"
+                         alt="Headphones">
+                    <h3>Headphones</h3>
+                    <p>Price: ₹2,000</p>
+                    <button>Add to Cart</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="fashion">
+            <h2>Fashion Products</h2>
+
+            <div class="products">
+
+                <div class="card">
+                    <img src="https://placehold.co/150x130?text=Shirt"
+                         alt="Shirt">
+                    <h3>Men's Shirt</h3>
+                    <p>Price: ₹999</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://placehold.co/150x130?text=Shoes"
+                         alt="Shoes">
+                    <h3>Shoes</h3>
+                    <p>Price: ₹1,499</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://placehold.co/150x130?text=Watch"
+                         alt="Watch">
+                    <h3>Wrist Watch</h3>
+                    <p>Price: ₹1,999</p>
+                    <button>Add to Cart</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="offers">
+            <h2>Special Offers</h2>
+
+            <div class="static-box">
+            Normal Product Information
+            </div>
+
+            <p>Shop today and enjoy exciting discounts!</p>
+        </section>
+
+        <article>
+            <h2>About Our Shopping Website</h2>
+            <p>
+                This is an Amazon-style shopping website.
+                Explore electronics, fashion and many more products.
+            </p>
+        </article>
+
+    </main>
+
+    <div class="fixed">
+        Top Offers!
+    </div>
+
+    <footer>
+        <p>© 2026 Online Shopping Website</p>
+        <p>All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
